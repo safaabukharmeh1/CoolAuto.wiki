@@ -1,4 +1,4 @@
-This Wiki includes all of the Applications that are provided by CoolAutomation for testing purposes 
+This Wiki includes all of the Applications that are provided by CoolAutomation 
 
 1. Control desktop              https://control-stg.coolremote.net - intended for home users with basic functionalities 
 2. control mobile               https://control-stg.coolremote.net - cross-platform application
