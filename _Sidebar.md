@@ -1,5 +1,5 @@
 # Professional app Features
-
+- [Bacnet](Bacnet)
 - [Dashboard](Dashboard)
 - [Remote Control](Remote-Control)
 - [Reports](Reports)
