@@ -1,4 +1,4 @@
-
+[Control desktop](https://control-stg.coolremote.net)
 1. Control desktop              https://control-stg.coolremote.net - intended for home users with basic functionalities 
 2. control mobile               https://control-stg.coolremote.net - cross-platform application
 3. Professional desktop         https://professional-stg.coolremote.net - intended for business users with more advances functionalities 
