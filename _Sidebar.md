@@ -6,5 +6,4 @@
 - [Procedures](Procedures)
 - [Anomaly Rules](Anomaly-Rules)
 - [Smart Rules](Smart-Rules)
-- [Power Distribution](Power-Distribution)
 - [MyProfile](MyProfile)
