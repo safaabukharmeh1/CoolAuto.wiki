@@ -1,5 +1,5 @@
 
-# 1. [Control desktop](https://control-stg.coolremote.net) - intended for home users with basic functionalities 
+1. [Control desktop](https://control-stg.coolremote.net) - intended for home users with basic functionalities 
 2. [control mobile](https://control-stg.coolremote.net) - cross-platform application
 3. [Professional desktop](https://professional-stg.coolremote.net) - intended for business users with more advances functionalities 
 4. [professional mobile](https://professional-stg.coolremote.net) - cross-platform application
