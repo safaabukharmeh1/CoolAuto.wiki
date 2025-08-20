@@ -1,7 +1,7 @@
 # Welcome to the CoolAutomation QA Wiki! 🎉
 
 ## Quick Links
-[text](url)
+[Apps overview](Apps overview)
 - [Apps overview](Apps overview) – Applications overview and component details 
 - [QA & Testing](QA-Testing) – Test strategies, scenarios, automation guides, and known issues
 - [Release Notes](Release-Notes) – Updates and changes across versions
