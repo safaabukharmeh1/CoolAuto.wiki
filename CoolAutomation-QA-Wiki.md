@@ -1,7 +1,7 @@
 # Welcome to the CoolAutomation QA Wiki! 🎉
 
 ## Quick Links
-- [Getting Started](Getting-Started) – Installation steps and environment setup
+- [Apps overview](Getting-Started) – An overview of our applications 
 - [Architecture](Architecture) – System overview and component details
 - [QA & Testing](QA-Testing) – Test strategies, scenarios, automation guides, and known issues
 - [Release Notes](Release-Notes) – Updates and changes across versions
