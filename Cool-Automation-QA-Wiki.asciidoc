@@ -1,6 +1,4 @@
-# Welcome to the CoolAutomation wiki!
-
-## This Wiki includes all Applications that are provided by cool automation (stg environment links)
+This Wiki includes all Applications that are provided by cool automation (stg environment links)
 
 1. Control desktop              https://control-stg.coolremote.net
 2. control mobile               cross-platform application
