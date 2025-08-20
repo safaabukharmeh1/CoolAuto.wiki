@@ -1,6 +1,5 @@
 # Professional app Features
 - [Bacnet](Bacnet)
-- [BACnet Mapping](BACnet-Mapping)
 - [DualSetpoint](DualSetpoint)
 - [Auto Changeover](Auto-Changeover)
 - [Interlocking](Interlocking)
