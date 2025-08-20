@@ -6,4 +6,4 @@
 5. [Console Desktop](https://console-stg.coolremote.net) - intended for Admin users to manage users/sites/customers/devices/subscription etc.. 
 6. Local control desktop      Designed specifically for NG devices (looks like control desktop with added features from the professional app)
 7. Local control mobile       Not available yet
-8. NG Config                  Designed specifically for NG devices (Similar to console desktop but for NG devices)
+8. [Console Desktop](NG Config)                  Designed specifically for NG devices (Similar to console desktop but for NG devices)
