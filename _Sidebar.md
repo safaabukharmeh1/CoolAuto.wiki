@@ -1,5 +1,5 @@
 ## Application Features
-url[text]
+- url[text]
 - [Dashboard](Dashboard)
 - [Remote Control](Remote-Control)
 - [Reports](Reports)
