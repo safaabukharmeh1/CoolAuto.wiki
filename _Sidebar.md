@@ -4,7 +4,6 @@
 - [Auto Changeover](Auto-Changeover)
 - [Interlocking](Interlocking)
 - [Procedures](Procedures)
-- [Notification Settings](Notification-Settings)
 - [Anomaly Rules](Anomaly-Rules)
 - [Smart Rules](Smart-Rules)
 - [Power Distribution](Power-Distribution)
