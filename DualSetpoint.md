@@ -14,4 +14,5 @@ Example (default values):
 * > when heat 18  |  cool 28 
 * > Cool → room temp >= 24 set setpoint to 28, mode to cool 
 * > Heat → room temp <= 22 set setpoint to 18, mode to heat
-Note to be confirmed: when temp is 23 setpoint is changed but not mode
+
+*Note to be confirmed: when temp is 23 setpoint is changed but not mode
