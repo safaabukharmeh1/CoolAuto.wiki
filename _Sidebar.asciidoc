@@ -1,5 +1,5 @@
 
-Dashboard[https://github.com/safaabukharmeh1/CoolAuto/wiki/Dashboard] 
+* Dashboard
 
 * Remote Control
 * Reports
