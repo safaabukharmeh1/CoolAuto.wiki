@@ -1,5 +1,4 @@
-*key features:*
-* Dashboard
+Dashboard[Dashboard] 
 * Remote Control
 * Reports
 * Unit Diagnostics
