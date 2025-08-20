@@ -1,4 +1,4 @@
-# General info:
+# General info
 
 **GPIO** - Sensors types can be changed to binary output (for testing sensor schedules/on/off)
 
