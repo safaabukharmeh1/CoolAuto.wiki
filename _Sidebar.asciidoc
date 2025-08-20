@@ -1,58 +1,23 @@
-# CoolAutomation QA Wiki
-
-- [Home](Home)
-
-## Getting Started
-- [Installation](Installation)
-- [Environment Setup](Environment-Setup)
-
-## Architecture
-- [System Overview](System-Overview)
-- [Components](Components)
-
-## QA & Testing
-- [Test Strategy](Test-Strategy)
-- [Test Scenarios](Test-Scenarios)
-- [Automation Guide](Automation-Guide)
-- [Known Issues](Known-Issues)
-
-## Releases
-- [Release Notes](Release-Notes)
-
-## FAQ
-- [Common Questions](FAQ)
-
-## External Links
-- [Project Repository](https://github.com/your-org/your-repo)
-- [Internal Documentation](https://internal-docs.company.com)
-
-
-
-
-* Dashboard
-
-* Remote Control
-* Reports
-* Unit Diagnostics
-* System diagnostics
-* Units statistics
-* Activity Audit
-* Alert Log
-* Site management 
-* BACnet Mapping
-* App Control
-* WRC Restrictions 
-* Groups
-* Setback
-* User Management 
-* Auto Changeover
-* Interlocking 
-* Procedures 
-* Notification settings 
-* Anomaly Rules 
-* Smart Rules 
-* Power Distribution
- 
- 
-
-
+## Application Features
+- [Dashboard](Dashboard)
+- [Remote Control](Remote-Control)
+- [Reports](Reports)
+- [Unit Diagnostics](Unit-Diagnostics)
+- [System Diagnostics](System-Diagnostics)
+- [Units Statistics](Units-Statistics)
+- [Activity Audit](Activity-Audit)
+- [Alert Log](Alert-Log)
+- [Site Management](Site-Management)
+- [BACnet Mapping](BACnet-Mapping)
+- [App Control](App-Control)
+- [WRC Restrictions](WRC-Restrictions)
+- [Groups](Groups)
+- [Setback](Setback)
+- [User Management](User-Management)
+- [Auto Changeover](Auto-Changeover)
+- [Interlocking](Interlocking)
+- [Procedures](Procedures)
+- [Notification Settings](Notification-Settings)
+- [Anomaly Rules](Anomaly-Rules)
+- [Smart Rules](Smart-Rules)
+- [Power Distribution](Power-Distribution)
