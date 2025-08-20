@@ -11,6 +11,7 @@
 - [Site Management](Site-Management)
 - [BACnet Mapping](BACnet-Mapping)
 - [App Control](App-Control)
+- [DualSetpoint](DualSetpoint)
 - [WRC Restrictions](WRC-Restrictions)
 - [Groups](Groups)
 - [Setback](Setback)
