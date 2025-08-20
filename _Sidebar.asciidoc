@@ -1,3 +1,33 @@
+# CoolAutomation QA Wiki
+
+- [Home](Home)
+
+## Getting Started
+- [Installation](Installation)
+- [Environment Setup](Environment-Setup)
+
+## Architecture
+- [System Overview](System-Overview)
+- [Components](Components)
+
+## QA & Testing
+- [Test Strategy](Test-Strategy)
+- [Test Scenarios](Test-Scenarios)
+- [Automation Guide](Automation-Guide)
+- [Known Issues](Known-Issues)
+
+## Releases
+- [Release Notes](Release-Notes)
+
+## FAQ
+- [Common Questions](FAQ)
+
+## External Links
+- [Project Repository](https://github.com/your-org/your-repo)
+- [Internal Documentation](https://internal-docs.company.com)
+
+
+
 
 * Dashboard
 
