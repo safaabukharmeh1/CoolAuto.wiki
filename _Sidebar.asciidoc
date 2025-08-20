@@ -1,1 +1,27 @@
-Professional app
+*key features:*
+* Dashboard
+* Remote Control
+* Reports
+* Unit Diagnostics
+* System diagnostics
+* Units statistics
+* Activity Audit
+* Alert Log
+* Site management 
+* BACnet Mapping
+* App Control
+* WRC Restrictions 
+* Groups
+* Setback
+* User Management 
+* Auto Changeover
+* Interlocking 
+* Procedures 
+* Notification settings 
+* Anomaly Rules 
+* Smart Rules 
+* Power Distribution
+ 
+ 
+
+
