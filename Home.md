@@ -3,8 +3,7 @@
 ## Quick Links
 - [Apps overview](https://github.com/safaabukharmeh1/CoolAuto/wiki/Apps-overview) – Applications overview and component details 
 - [QA & Testing](QA-Testing) – Test strategies, scenarios, automation guides, and known issues
-- [Release Notes](Release-Notes) – Updates and changes across versions
-- [FAQ](FAQ) – Answers to common questions
+
 
 ---
 
