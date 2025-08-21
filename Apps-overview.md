@@ -1,7 +1,7 @@
 
 1. [Control desktop](https://control-stg.coolremote.net) - intended for home users with basic functionalities 
 2. [Control Mobile](https://control-stg.coolremote.net) - cross-platform application [ControlMobile Wiki](ControlMobile)
-3. [Professional Desktop](https://professional-stg.coolremote.net) - intended for business users with more advanced functionalities 
+3. [Professional Desktop](https://professional-stg.coolremote.net) - intended for business users with more advanced functionalities [ProfessionalDesktop](ProfessionalDesktop) 
 4. [professional Mobile](https://professional-stg.coolremote.net) - cross-platform application
 5. [Console Desktop](https://console-stg.coolremote.net) - intended for Admin users to manage users/sites/customers/devices/subscription etc.. 
 6. [LocalControl](LocalControl) Local Control Desktop, Designed specifically for NG devices Local units (looks like control desktop with added features from the professional app)
