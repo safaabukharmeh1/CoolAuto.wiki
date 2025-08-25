@@ -1,6 +1,6 @@
-### Setback schedule is under the control settings tab 
+### Setback schedule is located under the control settings tab 
 
-**It switches units on/off based on room temperature taking into consideration setpoints and threshold provided by user**
+**It switches units on/off based on room temperature taking into consideration setpoints and threshold set by the user**
 
 ## Example:
 
