@@ -1,2 +1,4 @@
 * [Setback](Setback)
-* [autochangeover](AutoChangeover)
+* [Auto changeover](AutoChangeover)
+* [Interlocking](interlocking)
+* [Procedures](Procedures)
