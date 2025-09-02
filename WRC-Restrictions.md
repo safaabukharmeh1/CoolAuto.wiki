@@ -25,4 +25,4 @@ Known Issues:
 https://coolautomation.atlassian.net/browse/CS-351
 
 ## How to test WRC Locks on Edge devices:
-When restricting state, mode or setpoint from the LocalControl App, commands needs to be sent from the local config app terminal, like `off L1.001` or `SP L1.001 23` or `cool L1.001` or `heat L1.001`, and verify using `ls` command that state/mode/or setpoint has not changed changed
+When restricting state, mode or setpoint from the LocalControl App, commands needs to be sent from the local config app terminal, like `off L1.001` or `SP L1.001 23` or `cool L1.001` or `heat L1.001`, and verify using the `ls` command that locks are applied and state/mode/or setpoint has not changed 
