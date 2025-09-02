@@ -1,5 +1,8 @@
 ### WRC provides a set of restrictions that can be applied to control units (HVAC level/Thermostat). 
 
+Known Issues: 
+https://coolautomation.atlassian.net/browse/CS-351 
+
 These restrictions are applied either:
 
 * Manually: Restrictions are enforced immediately when configured, so when changed from the CoolAutomation apps it will look like it was changed but then after a while changes on restricted controls gets reversed within around a minute).
