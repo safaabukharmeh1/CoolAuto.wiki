@@ -18,7 +18,7 @@ These restrictions are applied either:
 1.    Allow all
 1.    Keep schedule settings
 
-* Copy Settings: Copy unit settings (excluding schedules) from one unit to other unit/s units for quicker configuration.
+* Copy Settings: Copy unit settings (excluding schedules) from one unit to other unit/s for faster configuration.
 
 Known Issues: 
 https://coolautomation.atlassian.net/browse/CS-351
