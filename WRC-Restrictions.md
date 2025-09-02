@@ -1,7 +1,7 @@
+Known Issues: 
+https://coolautomation.atlassian.net/browse/CS-351  
 ### WRC provides a set of restrictions that can be applied to control units (HVAC level/Thermostat). 
 
-Known Issues: 
-https://coolautomation.atlassian.net/browse/CS-351 
 
 These restrictions are applied either:
 
