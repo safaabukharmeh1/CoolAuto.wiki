@@ -24,5 +24,5 @@ For testing direct commands through console/config apps can be used.
 Known Issues: 
 https://coolautomation.atlassian.net/browse/CS-351
 
-## How to test WRC for Local Units/ LocalControl:
+## How to test WRC Locks on Edge devices:
 When restricting state, mode or setpoint from the LocalControl App, commands needs to be sent from the local config app terminal, like off L1.001 or SP L1.001 23 or cool L1.001 or heat L1.001 , and then verify with ls command that mode changed
