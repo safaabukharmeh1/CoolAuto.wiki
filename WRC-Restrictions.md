@@ -2,9 +2,10 @@
 
 These restrictions are applied either:
 
-* Manually: Restrictions are enforced immediately when configured (HVAC changes/Via thermostat, so when changed from the CoolAutomation apps it looks like it was changed and then change gets reversed within around a minute).
+* Manually: Restrictions are enforced immediately when configured, so when changed from the CoolAutomation apps it will look like it was changed but then after a while changes on restricted controls gets reversed within around a minute).
 
-   Note: LocalUnits/LocalControl app, wrc locks work only for hvac changes NOT from EDGE(local and cloud), and so for testing we use the terminal in the     console app and send direct commands like on/off, SP etc.
+   *Note: For edge devices behavior is slightly different, WRC locks works only on HVAC/thermostat level to prevent "foreign" changes, and it is not applied when changes are done from local/cloud apps.
+For testing direct commands through console/config apps can be used.
 
 
 * By Schedule: Restrictions are enforced according to predefined time periods using the available scheduler.
