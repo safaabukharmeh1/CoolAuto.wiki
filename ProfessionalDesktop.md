@@ -2,3 +2,5 @@
 * [Auto changeover](AutoChangeover)
 * [Interlocking](interlocking)
 * [Procedures](Procedures)
+* [WRC restrictions](WRCrestrictions)
+* [AppControl](AppControl)
