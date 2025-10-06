@@ -1,5 +1,7 @@
 This App is local on the NG device and can only see it's local units 
 So for example if we add a setback rule from the professional app that includes units from another device other than The NG device local units, these rules will be deleted by the local control app 
+If we register an NG device through the professional app and add rules, schedules to it, these will be synced with local control, and if device was unregistered then all rules/schedules will be deleted 
+it is possible to add rules/schedules from the LocalControl app to units before device is being registered through the professional app and they will be synced with the professional app after device registration.
 
 ### Local control app features:
 * Control (can Only see device's local units)
@@ -7,6 +9,11 @@ So for example if we add a setback rule from the professional app that includes 
 * Unit settings
 * Group management 
 * System control
-    Auto changeover
+* Control Settings
+    Auto changeover, similar to professional app (with external site temp not implemented yet)
     SetBack (only for local device units, deletes rules from the professional app that include other device's units)
+    WRC Restrictions, I identical to professional app
+    App Control, Identical to professional app 
+
+
 
