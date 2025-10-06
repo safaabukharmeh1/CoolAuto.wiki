@@ -12,7 +12,7 @@
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/8cdeedbf-ffe2-4501-b784-5936d0efd59a" />
 
 # BACnet main features:
-1. **Object mapping**, where creates a new mapping mapping template after manual objects discovery using the refresh button available at object mapping screen, after template is created and objects mapped and saved, mapping templated should be auto updated in he main mapping screen under mapping column and if we bind the device then mapped params will be available under unit diag 
+1. **Object mapping**, where creates a new mapping mapping template after manual objects discovery using the refresh button available at object mapping screen, after template is created and objects mapped and saved, mapping template should be auto updated in he main mapping screen under mapping column and if we bind the device then mapped params will be available under unit diag 
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/bf78d1cd-274d-4599-b64a-e4ab788feafe" />
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/f1562a0f-6b81-49ba-9438-1396b4a97447" />
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/5b46971e-5f84-401c-9ae7-2602c5cde4fd" />
