@@ -1,0 +1,17 @@
+## General details
+
+* BACnet Mapping is a sub tab under site management (only available for customer and site admins if site has a BACnet support flag) 
+* Device can’t be bound until object mapping was done
+* Objects won’t be available automatically after adding device as manual device discovery is required (from BACnet Mapping page)
+
+# BACnet main features:
+1. Object mapping, where creates a new mapping mapping template after manual objects discovery using the refresh button available at object mapping screen, after template is created and objects mapped and saved, mapping templated should be auto updated in he main mapping screen under mapping column and if we bind the device then mapped params will be available under unit diag 
+1. Control UI, once mapping template was created user can add a control UI, to include all/some of the mapped params, and once it is created it should also be auto selected as current control UI for the device under BACnetmapping, Control UI column, and binding device after this would make the contorl UI available under remote control screen 
+
+
+
+
+
+
+
+
