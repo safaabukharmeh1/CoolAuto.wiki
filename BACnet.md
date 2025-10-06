@@ -1,6 +1,6 @@
-## General details
+### General details
 
-* ## BACnet Mapping is a sub tab under site management (only available for customer and site admins if site has a BACnet support flag) 
+## BACnet Mapping is a sub tab under site management (only available for customer and site admins if site has a BACnet support flag) 
 
 * Device can’t be bound until object mapping was done
 * Objects won’t be available automatically after adding device as manual device discovery is required (from BACnet Mapping page)
