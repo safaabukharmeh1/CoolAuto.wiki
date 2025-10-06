@@ -4,6 +4,8 @@
 * Device can’t be bound until object mapping was done
 * Objects won’t be available automatically after adding device as manual device discovery is required (from BACnet Mapping page)
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/8fb169af-bd5b-4395-a556-a911bb8ae007" />
+* Objects won't be available under Remote Control or Unit Diag until device is bound 
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/8cdeedbf-ffe2-4501-b784-5936d0efd59a" />
 
 # BACnet main features:
 1. **Object mapping**, where creates a new mapping mapping template after manual objects discovery using the refresh button available at object mapping screen, after template is created and objects mapped and saved, mapping templated should be auto updated in he main mapping screen under mapping column and if we bind the device then mapped params will be available under unit diag 
