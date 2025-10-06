@@ -7,6 +7,9 @@
 
 # BACnet main features:
 1. **Object mapping**, where creates a new mapping mapping template after manual objects discovery using the refresh button available at object mapping screen, after template is created and objects mapped and saved, mapping templated should be auto updated in he main mapping screen under mapping column and if we bind the device then mapped params will be available under unit diag 
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/bf78d1cd-274d-4599-b64a-e4ab788feafe" />
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/f1562a0f-6b81-49ba-9438-1396b4a97447" />
+
 1. **Control UI**, once mapping template was created user can add a control UI, to include all/some of the mapped params, and once it is created it should also be auto selected as current control UI for the device under BACnetmapping, Control UI column, and binding device after this would make the contorl UI available under remote control screen 
 
 
