@@ -7,7 +7,7 @@ it is possible to add rules/schedules from the LocalControl app to units before 
 * **Control (can Only see device's local units)**
 * **User management (Local)**
 * **Unit settings**
-* **Group management **
+* **Group management**
 * **System control**
 * Control Settings
     1. **Auto changeover**, similar to professional app (with external site temp not implemented yet)
