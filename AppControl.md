@@ -7,6 +7,7 @@ or Dual Setpoints range and the key benefit here is that the same settings can b
 1. **Copy settings to**
 Using this feature we can apply same limits setings that were saved for selected unit to other multiple units 
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/7f165319-d175-48ff-8fc4-977396b28218" />
+
 **note that on copy settings schedules will also be copied**
 
 2. **Scheduler**
