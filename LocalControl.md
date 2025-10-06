@@ -10,10 +10,10 @@ it is possible to add rules/schedules from the LocalControl app to units before 
 * Group management 
 * System control
 * Control Settings
-    > Auto changeover, similar to professional app (with external site temp not implemented yet)
-    > SetBack (only for local device units, deletes rules from the professional app that include other device's units)
-    > WRC Restrictions, I identical to professional app
-    > App Control, Identical to professional app 
+    1. Auto changeover, similar to professional app (with external site temp not implemented yet)
+    1. SetBack (only for local device units, deletes rules from the professional app that include other device's units)
+    1. WRC Restrictions, I identical to professional app
+    1. App Control, Identical to professional app 
 
 
 
