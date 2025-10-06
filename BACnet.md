@@ -11,6 +11,8 @@
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/f1562a0f-6b81-49ba-9438-1396b4a97447" />
 
 1. **Control UI**, once mapping template was created user can add a control UI, to include all/some of the mapped params, and once it is created it should also be auto selected as current control UI for the device under BACnetmapping, Control UI column, and binding device after this would make the contorl UI available under remote control screen 
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/f164f70f-cb3a-4125-8c25-3ddfeed18479" />
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/6504ab95-fcd1-44a7-bb21-e822d1107171" />
 
 
 
