@@ -9,6 +9,7 @@ it is possible to add rules/schedules from the LocalControl app to units before 
 * **Unit settings** (To edit unit name, show/hide, Louver control, Fan speed contro, Enabled/Disable autotimer, and enable/disabled temperature limits)
 * **Group management** (Add edit/delete units groups)
 * **System control** (Do actions on systems like mode and on/off) + other functionalities are disabled for now (add/edit system)
+* **Site Management - Disabled 
 * **Control Settings**
     1. **Auto changeover**, similar to professional app (with external site temp not implemented yet)
     1. **SetBack** (only for local device units, deletes rules from the professional app that include other device's units)
