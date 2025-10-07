@@ -5,8 +5,8 @@ it is possible to add rules/schedules from the LocalControl app to units before 
 
 ### Local control app features:
 * **Control (can Only see device's local units)**
-* **User management (Local)**
-* **Unit settings**
+* **User management (No invites)**
+* **Unit settings** (To edit unit name, show/hide, Louver control, Fan speed contro, Enabled/Disable autotimer, and enable/disabled temperature limits)
 * **Group management**
 * **System control**
 * **Control Settings**
