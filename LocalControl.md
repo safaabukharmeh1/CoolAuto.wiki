@@ -14,15 +14,12 @@ it is possible to add rules/schedules from the LocalControl app to units before 
     1. **Auto changeover**, similar to professional app (with external site temp not implemented yet)
     1. **SetBack** (only for local device units, deletes rules from the professional app that include other device's units)
     1. **WRC Restrictions**, I identical to the professional app
-    
-***
-to test with terminal in local config app. when you set wrc locks in prof app for state, mode or setpoint you can send control    
+    > to test with terminal in local config app. when you set wrc locks in prof app for state, mode or setpoint you can send control    
     commands in terminal, like off L1.001 or SP L1.001 23 or cool L1.001 or heat L1.001 , and check with ls . state, mode or setpoint will be restored 
     1. **App Control**, Identical to professional app 
 
 
 
 
-***
 
-***
+
