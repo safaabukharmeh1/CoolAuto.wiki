@@ -4,7 +4,7 @@
 * Auto changeover is available for control if selected site has a device with `isEnableChangeover=true`
 * There is an issue in Daikin that all units of the same system needs to be in the same mode
 * System can belong to 1 rule /  rule can have more than 1 system
-* It applies the condition if current unit mode is cool or heat only (regardless unit status)
+* It applies the condition if current unit mode is cool or heat and status is on only (there is a request to apply regardless unit statusregardless unit status)
 * First change takes shorter than second, second may take longer 
 
 
